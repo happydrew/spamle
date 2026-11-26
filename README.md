@@ -90,3 +90,19 @@ Spamle can restore Daily or Practice progress when the same browser still has it
 Use Spamle Sprint if you want the pressure of the timer, or Relaxed if you want to see how many answers you can recall at your own pace. When there is time for the full category word game, [play the five-category Daily](https://spamle.org/#play).
 
 Questions about a category or accepted answer? Email [support@spamle.org](mailto:support@spamle.org) and include the edition date and prompt.
+
+## Related resources
+
+- [Product Hunt — Spamle product page](https://www.producthunt.com/products/spamle)
+- [X — Spamle post](https://x.com/compareheights/status/2125251769785868398)
+- [LinkedIn — Spamle update](https://www.linkedin.com/feed/update/urn:li:activity:7531018046891606016/)
+- [Peerlist — Spamle post](https://peerlist.io/scroll/post/ACTHR8DMO8GNJQQMA1MOOP9RQ89E87)
+- [Medium — How to Play Spamle: Make the Most of Seven Seconds](https://medium.com/@zhugetd/how-to-play-spamle-make-the-most-of-seven-seconds-1fa1a148ed5f)
+- [note — Spamle article](https://note.com/brainy_ixora2792/n/n747162f749a1)
+- [Patreon — Spamle playing guide](https://www.patreon.com/compareheights_org/posts/how-to-play-make-176458865)
+- [Velog — Seven-second timer guide in Korean](https://velog.io/@drewgrant616/Spamle-%EC%A0%95%EB%8B%B5%EC%9D%84-%EB%A7%9E%ED%9E%90-%EB%95%8C%EB%A7%88%EB%8B%A4-7%EC%B4%88%EA%B0%80-%EB%8F%8C%EC%95%84%EC%98%A4%EB%8A%94-%ED%83%80%EC%9D%B4%EB%A8%B8)
+- [PromptZone — How to Play Spamle: Make the Most of Seven Seconds](https://www.promptzone.com/drewgrant/how-to-play-spamle-make-the-most-of-seven-seconds-53a3)
+- [Google Sites — Spamle page](https://sites.google.com/view/spamle/home)
+- [DEV Community — Spamle: What Counts in a Category Word Game?](https://dev.to/drew_grant_7c81ce9e84426a/spamle-what-counts-in-a-category-word-game-15j7)
+- [Pinterest — Spamle pin](https://ch.pinterest.com/pin/919367711461141571/)
+- [Website Carbon — Spamle.org report](https://www.websitecarbon.com/website/spamle-org/)
